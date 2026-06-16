@@ -1,0 +1,35 @@
+# Dataset (large, don't commit to GitHub)
+India_runs_data_and_ai_challenge/
+data/
+
+# Generated outputs (don't commit)
+outputs/
+models/
+*.csv
+*.pkl
+*.npy
+*.index
+*.jsonl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled stuff
+*.so
+*.o
+*.a
